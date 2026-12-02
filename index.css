@@ -45,8 +45,8 @@ position:fixed;
 top:0;
 left:0;
 height:80px;
-width:100%;
-padding: 1rem 9%;
+width:4000px;
+padding: 1rem 120px;
 display:flex;
 align-items: center;
 z-index:100;
@@ -107,7 +107,7 @@ font-size:1rem;
 }
 .home-img img{
 position:relative;
-border-radius: 10%;
+border-radius: 10px;
 }
 @import url('https://fonts.cdnfonts.com/css/new-super-mario-font-u');
 .mario-text{
