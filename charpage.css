@@ -1,0 +1,44 @@
+*{
+    padding:0;
+}
+body{
+    background-color: black;
+}
+.logo{
+    display:inline-block;
+    font-size:3rem;
+    color:white;
+    -webkit-text-stroke: 1px red;
+    font-weight:800;
+    cursor:pointer;
+    transition:.5s ease;
+    }
+.logo:hover{
+    transition: transform .3s ease;
+    transform:scale(1.1);
+}
+header{
+    margin-top:20px;
+    position:fixed;
+    top:0;
+    left:0;
+    height:80px;
+    width:100%;
+    padding: 1rem 9%;
+    display:flex;
+    align-items: center;
+    z-index:100;
+}
+nav a{
+    display:inline-block;
+    font-size:1.8rem;
+    color:white;
+    margin-left:4rem;
+    transition: .3s ease;
+    cursor:pointer;
+    border-bottom:3px solid transparent;
+}
+nav a:hover,nav a.active{
+    color:red;
+    border-bottom-color:darkred;
+}
