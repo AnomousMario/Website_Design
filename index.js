@@ -18,9 +18,9 @@ const page = {
         </div>`,
     contact:`<div class="contact-img"></div> 
     <div class="contact-content other-text">
-    <h1>Placeholder Heading</h1>
-    <h3>Placeholder Third Heading</h3>
-    <p>Placeholder Text</p>
+    <h1>Another Placeholder Heading</h1>
+    <h3>Another Placeholder Third Heading</h3>
+    <p>Another Placeholder Text</p>
     </div>`
 };
 function loadPage(pageId){

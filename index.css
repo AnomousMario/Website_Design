@@ -21,6 +21,14 @@ display:grid;
 place-items:center;
 animation:movingBackground 10s linear infinite;
 }
+@keyframes movingBackground {
+    0% {
+      background-position: 0 0;
+    }
+    100% {
+      background-position: 140px 180px; /* Adjust values to change direction/speed */
+    }
+}
 .overlay{
 background-color: rgba(0,0,0,.7);
 z-index:2;
@@ -31,14 +39,6 @@ min-width:100vw;
 min-height:100vh;
 position:fixed;
 }
-@keyframes movingBackground {
-    0% {
-      background-position: 0 0;
-    }
-    100% {
-      background-position: 140px 180px; /* Adjust values to change direction/speed */
-    }
-  }
 header{
 margin-top:20px;
 position:fixed;
@@ -120,6 +120,15 @@ font-family: 'Utendo', sans-serif;
 span{
 color:white;
 -webkit-text-stroke: 1px red;
+animation: textstrokeColor 6s linear infinite;
+}
+@keyframes textstrokeColor{
+  0% {
+    filter: hue-rotate(0deg);
+  }
+  100% {
+    filter: hue-rotate(360deg);
+  }
 }
 .project{
 display:flex;
@@ -174,4 +183,16 @@ font-weight:700;
 }
 .contact .contact-content p{
 font-size:1rem;
+}
+.home,.project,.contact{
+  border-width:3px;
+  border-style:solid;
+  animation: borderColorCycle 6s linear infinite;
+}
+@keyframes borderColorCycle{
+  0% {border-color:red;}
+  25% {border-color:orange;}
+  50% {border-color:yellow;}
+  75% {border-color:green;}
+  100% {border-color:red;}
 }
