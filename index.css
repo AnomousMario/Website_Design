@@ -148,3 +148,30 @@ font-weight:700;
 .project .project-content p{
 font-size:1rem;
 }
+.contact{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:8rem;
+background-color:rgba(0,0,0);
+border-radius: 10px;
+border-style: solid;
+border-color: red;
+z-index:3;
+position:fixed;
+padding-top:10px;
+padding-bottom:10px;
+padding-left: 10px;
+padding-right: 10px;
+}
+.contact .contact-content h1{
+font-size:3rem;
+font-weight:700;
+}
+.contact .contact-content h3{
+font-size:2rem;
+font-weight:700;
+}
+.contact .contact-content p{
+font-size:1rem;
+}
