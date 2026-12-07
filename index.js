@@ -6,16 +6,27 @@ const page = {
         <img src="ProfilePic.png" alt="Profile Image">
         </div>
         <div class="home-content other-text">
-        <h1>Hello I go by <span class="mario-text">AnomousMario</span> online or just Mari0.</h1>
+        <h1>Hello I go by <span class="mario-text">AnomousMario</span> online or just <span class="mario-text">Mari0</span>.</h1>
         <h3>Big Mario Enthusiast</h3>
         <p>I mainly goof around with code; particularly HTML and CSS. I do not know what else to say, but if you read through all of this I hope you have a good day.</p>
         </div>`,
-    project:`<div class="project-img"></div> 
+    project:`
+    <div class="project-inner-project">    
+        <div class="project-img"><img src="MarioWeb.png"></div> 
         <div class="project-content other-text">
-        <h1>Placeholder Heading</h1>
-        <h3>Placeholder Third Heading</h3>
-        <p>Placeholder Text</p>
-        </div>`,
+        <h1>The Mario Website</h1>
+        <h3>Filled with Mario Enthusiasm</h3>
+        <p>This website is dedicated to making a fun website for the Mario fanatics to enjoy Mario content at its fullest.*</p>
+        </div>
+    </div><br>
+    <div class="project-inner-project">
+        <div class="project-img"><img src="MarioPlaceholder.png"></div> 
+        <div class="project-content other-text">
+        <h1>Clover's RPG Biography</h1>
+        <h3>Prototype Mania</h3>
+        <p>This website is in EXTREMELY early phase so nothing is final. Shoutout to WitheredDetective for helping out.</p>
+        </div>
+    </div>`,
     contact:`<div class="contact-img"></div> 
     <div class="contact-content other-text">
     <h1>Another Placeholder Heading</h1>
