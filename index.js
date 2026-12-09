@@ -12,15 +12,16 @@ const page = {
         </div>`,
     project:`
     <div class="project-inner-project">    
-        <div class="project-img"><img src="MarioWeb.png"></div> 
+        <div class="project-img"><a href="menu.html" target="_blank"><img src="MarioWeb.png"></a></div> 
         <div class="project-content other-text">
         <h1>The Mario Website</h1>
         <h3>Filled with Mario Enthusiasm</h3>
         <p>This website is dedicated to making a fun website for the Mario fanatics to enjoy Mario content at its fullest.*</p>
+        <p style="font-size:10px; text-align:center">*Not guarenteed.</p>
         </div>
     </div><br>
     <div class="project-inner-project">
-        <div class="project-img"><img src="MarioPlaceholder.png"></div> 
+        <div class="project-img"><a href="bioalt.html" target="_blank"><img src="MarioPlaceholder.png"></a></div> 
         <div class="project-content other-text">
         <h1>Clover's RPG Biography</h1>
         <h3>Prototype Mania</h3>
